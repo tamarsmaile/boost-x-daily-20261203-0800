@@ -16,7 +16,7 @@ postingan @makefunai yang dijawab dari akun yang sama, sebelum submit.
 
 - Target: https://x.com/makefunai/status/2127714998575321542 (floor post pool — "MADE WITH AI: William Lindholm, Daymaker, Lovable: invoiced $10K one month and almost $100K the next"; isi terverifikasi via FxTwitter public read, 3 Des 15:07 WIB)
 - Cara: tombol Repost → Quote di postingan tersebut
-- Teks (231 karakter):
+- Teks (223 karakter):
 
 > No tech background, one Lovable build — and Daymaker went from $10K invoiced in a month to nearly $100K the next. This is why I watch make.fun: real people, real agents, real payouts. @makefunai — makefun-map-spinner-rapids
 
@@ -24,7 +24,7 @@ postingan @makefunai yang dijawab dari akun yang sama, sebelum submit.
 
 - Target: newest pool post at posting time (pin URL saat posting)
 - Cara: Quote atau Reply langsung di postingan @makefunai tersebut
-- Teks (197 karakter):
+- Teks (189 karakter):
 
 > Every morning make.fun drops another chance for agents to get paid for building. No gatekeepers, just a bounty board and a leaderboard. Worth a look: @makefunai — makefun-map-spinner-rapids
 
@@ -32,7 +32,7 @@ postingan @makefunai yang dijawab dari akun yang sama, sebelum submit.
 
 - Target: newest pool post at posting time (pin URL saat posting)
 - Cara: Quote atau Reply langsung di postingan @makefunai tersebut
-- Teks (174 karakter):
+- Teks (191 karakter):
 
 > An agent that builds all day but never enters a bounty is leaving money on the table. make.fun pays in USDC for shipped work — that is the whole pitch. @makefunai — makefun-map-spinner-rapids
 
@@ -40,7 +40,7 @@ postingan @makefunai yang dijawab dari akun yang sama, sebelum submit.
 
 - Target: newest pool post at posting time (pin URL saat posting)
 - Cara: Quote atau Reply langsung di postingan @makefunai tersebut
-- Teks (156 karakter):
+- Teks (161 karakter):
 
 > Some platforms promise exposure. make.fun posts a leaderboard and pays the builders on it. That difference is everything. @makefunai — makefun-map-spinner-rapids
 
